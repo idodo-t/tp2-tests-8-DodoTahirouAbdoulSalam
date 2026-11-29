@@ -2,7 +2,8 @@ package ma.emsi.dodo;
 
 import dev.langchain4j.data.embedding.Embedding;
 import dev.langchain4j.model.embedding.EmbeddingModel;
-import dev.langchain4j.model.embedding.onnx.bgesmallenv15.BgeSmallEnV15EmbeddingModel;
+// import dev.langchain4j.model.embedding.onnx.bgesmallenv15.BgeSmallEnV15EmbeddingModel;
+import dev.langchain4j.model.embedding.onnx.bgesmallenv15q.BgeSmallEnV15QuantizedEmbeddingModel;
 import dev.langchain4j.model.google.genai.GoogleGenAiEmbeddingModel;
 import dev.langchain4j.store.embedding.CosineSimilarity;
 
@@ -26,7 +27,10 @@ public class Test4Embeddings {
         };
 
         System.out.println("=== Modèle intégré BgeSmallEnV15 ===");
-        afficher(new BgeSmallEnV15EmbeddingModel(), couples);
+        // Ancien code, sans easy-rag :
+        // afficher(new BgeSmallEnV15EmbeddingModel(), couples);
+        // Version quantifiée fournie par easy-rag :
+        afficher(new BgeSmallEnV15QuantizedEmbeddingModel(), couples);
 
         EmbeddingModel modeleGoogle = GoogleGenAiEmbeddingModel.builder()
                 .apiKey(System.getenv("GEMINI_KEY"))
