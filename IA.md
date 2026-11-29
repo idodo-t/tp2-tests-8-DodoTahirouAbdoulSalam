@@ -1,7 +1,6 @@
 # Utilisation de l'IA - TP2 LangChain4j
 
-Nom : DODO TAHIROU ABDOUL SALAM - EMSI 5IASD G6 - n° 8
-Dépôt : https://github.com/idodo-t/tp2-tests-8-DodoTahirouAbdoulSalam
+DODO TAHIROU ABDOUL SALAM - n° 8
 
 ## Utilisation 1 : classe MeteoTool qui ne compile pas
 
