@@ -17,6 +17,8 @@ public class Test7Outils {
                 .modelName("gemini-3.5-flash-lite")
                 .temperature(0.3)
                 .timeout(Duration.ofSeconds(60))
+                .logRequests(true)
+                .logResponses(true)
                 .build();
 
         AssistantMeteo assistant = AiServices.builder(AssistantMeteo.class)
