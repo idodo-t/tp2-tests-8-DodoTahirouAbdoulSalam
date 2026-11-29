@@ -6,7 +6,7 @@ import dev.langchain4j.model.chat.ChatModel;
 import dev.langchain4j.model.google.genai.GoogleGenAiChatModel;
 import dev.langchain4j.service.AiServices;
 import ma.emsi.dodo.outil.meteo.MeteoTool;
-
+import ma.emsi.dodo.outil.meteo.GeolocalisationTool;
 import java.time.Duration;
 import java.util.Scanner;
 
@@ -22,8 +22,7 @@ public class Test7Outils {
         AssistantMeteo assistant = AiServices.builder(AssistantMeteo.class)
                 .chatModel(model)
                 .chatMemory(MessageWindowChatMemory.withMaxMessages(20))
-                .tools(new MeteoTool())
-                .build();
+                .tools(new MeteoTool(), new GeolocalisationTool())                .build();
 
         conversationAvec(assistant);
     }
